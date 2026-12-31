@@ -1,4 +1,4 @@
-# worldpopulation
+# worldpopulation <img src="man/figures/logo.png" align="right" height="139" alt="worldpopulation hex logo" />
 
 > Analyze population within circles around global city centers using high-resolution satellite data
 
